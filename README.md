@@ -33,10 +33,6 @@ The Serial Monitor displays the current level, LED sequence, player inputs, and 
 
 The supplied circuit diagram also shows an additional LED that is not independently controlled by the code.
 
-## Circuit Diagram
-
-![Arduino memory game circuit diagram](image.webp)
-
 ### Pin Connections
 
 | Component | Arduino pin |
@@ -76,8 +72,6 @@ The buttons are configured as `INPUT` and use external pull-down resistors, so a
 No additional Arduino libraries are required.
 
 ## Current Limitations
-
-- The supplied code initializes `level` to `6`, but only the first sequence element is initialized to a valid move (`L`). The first round cannot be completed correctly as written. Changing the starting level to `1` allows the game to begin with the initialized sequence.
 - The sequence array has a capacity of 50 moves, but the code does not prevent the level from exceeding this limit.
 - A startup sound is planned but has not yet been implemented.
 - The five-second timeout applies to waiting for a button press, not to waiting for its release.
