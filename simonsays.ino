@@ -9,7 +9,7 @@ const int LEFT_BUTTON = 12;
 const int SPEAKER = 7;
 
 const int MAX_LENGTH = 50;
-int level = 6;
+int level = 1;
 char seq[MAX_LENGTH] = {'L'};
 
 void setup() {
